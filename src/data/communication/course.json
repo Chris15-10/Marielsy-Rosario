@@ -1,0 +1,18 @@
+{
+  "subject": "Communication in the Professional and Commercial Field",
+  "major": "Modern Languages",
+  "institution": "IUTSO",
+  "institutionFull": "Instituto Universitario de Tecnología Superior de Oriente (IUTSO)",
+  "professor": "Louremi Igrejas",
+  "student": "Marielsy Rosario",
+  "description": "This course develops communication competencies in professional and commercial contexts. Students learn to effectively convey ideas, negotiate, persuade, and present information in both formal and informal business settings, with emphasis on real-world application.",
+  "baseRoute": "/communication",
+  "assignments": [
+    {
+      "id": 1,
+      "route": "/communication/actividad-1",
+      "title": "TALK ME INTO IT!",
+      "summary": "Simulates a professional networking scenario: a persuasive 3-minute elevator pitch to an HR manager, integrating powerful words and projecting professionalism through attire and vocal intonation."
+    }
+  ]
+}

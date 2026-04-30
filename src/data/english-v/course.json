@@ -1,0 +1,30 @@
+{
+  "subject": "English V",
+  "major": "Modern Languages",
+  "institution": "IUTSO",
+  "institutionFull": "Instituto Universitario de Tecnología Superior de Oriente (IUTSO)",
+  "professor": "Sergio Hernández",
+  "student": "Marielsy Rosario",
+  "description": "English V builds on advanced language competencies, focusing on complex communication strategies, academic writing, and professional discourse. Students develop critical reading skills, oral presentation techniques, and the ability to engage with authentic English materials across a variety of contexts.",
+  "baseRoute": "/english-v",
+  "assignments": [
+    {
+      "id": 1,
+      "route": "/english-v/actividad-1",
+      "title": "LET YOUR MIND FLY",
+      "summary": "Explores the complexities of narrative time through documentary research, covering subsequent, prior, simultaneous, and interpolated narration. Delivered as a structured presentation and audio recording."
+    },
+    {
+      "id": 2,
+      "route": "/english-v/actividad-2",
+      "title": "SAY IT BACKWARDS!",
+      "summary": "Focuses on inversion with negative adverbials through written grammar exercises and a multimedia recording demonstrating pronunciation and oral fluency."
+    },
+    {
+      "id": 3,
+      "route": "/english-v/actividad-3",
+      "title": "SHOWTIME",
+      "summary": "Covers the accurate use of negative adverbs through an informative poster and a video presentation, blending language mastery with digital content creation."
+    }
+  ]
+}

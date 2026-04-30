@@ -1,0 +1,14 @@
+[
+  {
+    "id": "english-v",
+    "name": "English V",
+    "shortName": "English V",
+    "route": "/english-v"
+  },
+  {
+    "id": "communication",
+    "name": "Communication in the Professional and Commercial Field",
+    "shortName": "Communication",
+    "route": "/communication"
+  }
+]
